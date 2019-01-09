@@ -27,6 +27,10 @@ Locations
   Ohio](https://www.fossilguy.com/sites/caesar-creek/index.htm)
 * [Falls of the Ohio State Park | Indoor and Outdoor Activities |
   Fossils, Wildlife, History](https://www.fallsoftheohio.org/)
+* [Fossil Collecting – Atlas of Ordovician
+  Life](http://www.ordovicianatlas.org/fossil-collecting/)
+
+
 
 
 
